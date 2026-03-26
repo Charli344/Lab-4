@@ -1,0 +1,75 @@
+body {
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+h1 {
+    color: aquamarine;
+    font-size: 50px;
+    text-align: center;
+}
+
+p {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: purple;
+    font-size: 30px;
+    text-align: center;
+
+}
+
+.container {
+    align-items: center;
+    text-align: center;
+    width: 1200px;
+    padding: 30px;
+}
+
+
+.btnRojo {
+    background-color: red;
+    color: white;
+    font-size: large;
+    padding: 5%;
+    border-radius: 15%;
+    border: none;
+    cursor: pointer;
+}
+
+.btnRojo:hover {
+    background-color: rgba(39, 39, 39, 0.308);
+}
+
+.btnVerde {
+    background-color: green;
+    color: white;
+    font-size: 15px;
+    padding: 5%;
+    border-radius: 15%;
+    border: none;
+    cursor: pointer;
+}
+
+.btnVerde:hover {
+    background-color: rgba(39, 39, 39, 0.308);
+}
+
+.btnAzul {
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+    padding: 5%;
+    border-radius: 15%;
+    border: none;
+    cursor: pointer;
+}
+
+.btnAzul:hover {
+    background-color: rgba(39, 39, 39, 0.308);
+}
